@@ -1,0 +1,27 @@
+{
+  "developers": [
+    { "id": "dev1", "name": "Jane Doe", "team": "Platform" },
+    { "id": "dev2", "name": "John Smith", "team": "Product" }
+  ],
+  "jira_issues": [
+    { "id": "ISSUE-1", "type": "Story", "status": "Done", "started_at": "2024-04-01T10:00:00Z", "completed_at": "2024-04-04T16:00:00Z" },
+    { "id": "ISSUE-2", "type": "Bug", "status": "Done", "started_at": "2024-04-05T09:00:00Z", "completed_at": "2024-04-06T11:00:00Z" },
+    { "id": "ISSUE-3", "type": "Story", "status": "Done", "started_at": "2024-04-07T14:00:00Z", "completed_at": "2024-04-12T10:00:00Z" },
+    { "id": "ISSUE-4", "type": "Story", "status": "Done", "started_at": "2024-04-15T08:00:00Z", "completed_at": "2024-04-16T17:00:00Z" }
+  ],
+  "pull_requests": [
+    { "id": "PR-1", "author": "dev1", "opened_at": "2024-04-02T09:00:00Z", "merged_at": "2024-04-03T10:00:00Z" },
+    { "id": "PR-2", "author": "dev1", "opened_at": "2024-04-05T14:00:00Z", "merged_at": "2024-04-08T09:00:00Z" },
+    { "id": "PR-3", "author": "dev2", "opened_at": "2024-04-10T11:00:00Z", "merged_at": "2024-04-10T15:00:00Z" },
+    { "id": "PR-4", "author": "dev1", "opened_at": "2024-04-15T16:00:00Z", "merged_at": "2024-04-17T11:00:00Z" }
+  ],
+  "deployments": [
+    { "id": "DEP-1", "timestamp": "2024-04-03T11:00:00Z", "status": "Success" },
+    { "id": "DEP-2", "timestamp": "2024-04-08T10:00:00Z", "status": "Success" },
+    { "id": "DEP-3", "timestamp": "2024-04-10T16:00:00Z", "status": "Success" },
+    { "id": "DEP-4", "timestamp": "2024-04-17T12:00:00Z", "status": "Success" }
+  ],
+  "bugs": [
+    { "id": "BUG-1", "found_at": "2024-04-05T10:00:00Z", "related_issue_id": "ISSUE-1" }
+  ]
+}
